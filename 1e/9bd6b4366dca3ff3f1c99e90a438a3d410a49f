@@ -1,0 +1,18 @@
+index.html
+  h_201ab9ad40b706 1-28
+privacy.html
+  h_201ab9ad40b706 1-45
+style.css
+  h_201ab9ad40b706 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1e9bd6b4366dca3ff3f1c99e90a438a3d410a49f",
+  "prompts": {},
+  "humans": {
+    "h_201ab9ad40b706": {
+      "author": "bvdsteen <116662746+bvdsteen@users.noreply.github.com>"
+    }
+  }
+}
