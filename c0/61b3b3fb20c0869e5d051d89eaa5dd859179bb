@@ -1,0 +1,19 @@
+privacy.html
+  s_4664a39a68551a::t_546594dcd84e6a 20,24,30,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c061b3b3fb20c0869e5d051d89eaa5dd859179bb",
+  "prompts": {},
+  "sessions": {
+    "s_4664a39a68551a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a3838a31-443f-4f2a-81df-3beff903e74f",
+        "model": "unknown"
+      },
+      "human_author": "bvdsteen <116662746+bvdsteen@users.noreply.github.com>"
+    }
+  }
+}
